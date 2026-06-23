@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Disclaimer — ClearLab</title>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,300;9..40,400;9..40,500;9..40,600&family=DM+Serif+Display&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --blue: #2563EB;
+    --blue-light: #EFF6FF;
+    --blue-mid: #DBEAFE;
+    --text: #0F172A;
+    --text-secondary: #475569;
+    --text-muted: #94A3B8;
+    --border: #E2E8F0;
+    --bg: #F8FAFC;
+    --white: #FFFFFF;
+    --radius: 16px;
+    --orange: #EA580C;
+    --orange-light: #FFF7ED;
+    --orange-mid: #FED7AA;
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body { font-family: 'DM Sans', sans-serif; background: var(--bg); color: var(--text); line-height: 1.7; font-size: 16px; -webkit-font-smoothing: antialiased; }
+  header { background: var(--white); border-bottom: 1px solid var(--border); padding: 20px 0; position: sticky; top: 0; z-index: 10; }
+  .header-inner { max-width: 740px; margin: 0 auto; padding: 0 24px; display: flex; align-items: center; gap: 12px; }
+  .app-icon { width: 38px; height: 38px; background: var(--blue); border-radius: 10px; display: flex; align-items: center; justify-content: center; flex-shrink: 0; }
+  .app-icon svg { width: 20px; height: 20px; stroke: white; fill: none; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+  .app-name { font-size: 17px; font-weight: 600; color: var(--text); }
+  .app-name span { color: var(--blue); }
+  main { max-width: 740px; margin: 0 auto; padding: 40px 24px 80px; }
+
+  .hero { background: var(--white); border: 1px solid var(--border); border-radius: var(--radius); padding: 40px; margin-bottom: 16px; text-align: center; }
+  .hero-badge { display: inline-flex; align-items: center; gap: 6px; background: var(--orange-light); color: var(--orange); font-size: 13px; font-weight: 500; padding: 5px 14px; border-radius: 100px; margin-bottom: 16px; }
+  .hero-badge svg { width: 13px; height: 13px; stroke: var(--orange); fill: none; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+  .hero h1 { font-family: 'DM Serif Display', serif; font-size: 38px; font-weight: 400; color: var(--text); margin-bottom: 10px; line-height: 1.2; }
+  .hero p { color: var(--text-secondary); font-size: 15px; max-width: 440px; margin: 0 auto 20px; }
+  .updated-pill { display: inline-flex; align-items: center; gap: 6px; background: var(--bg); border: 1px solid var(--border); border-radius: 100px; padding: 5px 14px; font-size: 13px; color: var(--text-muted); }
+  .updated-pill svg { width: 12px; height: 12px; stroke: var(--text-muted); fill: none; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+
+  .section { background: var(--white); border: 1px solid var(--border); border-radius: var(--radius); padding: 28px 32px; margin-bottom: 12px; }
+  .section-header { display: flex; align-items: center; gap: 12px; margin-bottom: 20px; padding-bottom: 16px; border-bottom: 1px solid var(--border); }
+  .section-icon { width: 36px; height: 36px; background: var(--blue-light); border-radius: 10px; display: flex; align-items: center; justify-content: center; flex-shrink: 0; }
+  .section-icon.orange { background: var(--orange-light); }
+  .section-icon svg { width: 17px; height: 17px; stroke: var(--blue); fill: none; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+  .section-icon.orange svg { stroke: var(--orange); }
+  .section h2 { font-family: 'DM Serif Display', serif; font-size: 21px; font-weight: 400; color: var(--text); }
+  .section h3 { font-size: 13px; font-weight: 600; color: var(--text); text-transform: uppercase; letter-spacing: 0.06em; margin: 20px 0 8px; }
+  .section h3:first-child { margin-top: 0; }
+
+  p { color: var(--text-secondary); font-size: 15px; margin-bottom: 10px; line-height: 1.7; }
+  p:last-child { margin-bottom: 0; }
+  p.caps { color: var(--text); font-size: 14px; font-weight: 500; line-height: 1.6; }
+
+  .highlight { background: var(--blue-light); border: 1px solid var(--blue-mid); border-radius: 12px; padding: 14px 18px; margin: 14px 0; }
+  .highlight p { color: #1E40AF; font-size: 14px; margin: 0; line-height: 1.6; }
+  .highlight strong { color: #1D3A8A; }
+
+  .highlight.orange { background: var(--orange-light); border-color: var(--orange-mid); }
+  .highlight.orange p { color: #9A3412; }
+  .highlight.orange strong { color: #7C2D12; }
+
+  a { color: var(--blue); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+
+  .contact-card { background: var(--text); border-radius: var(--radius); padding: 36px 32px; text-align: center; margin-top: 12px; }
+  .contact-card h2 { font-family: 'DM Serif Display', serif; font-size: 26px; font-weight: 400; color: var(--white); margin-bottom: 8px; }
+  .contact-card p { color: #94A3B8; font-size: 15px; margin-bottom: 22px; }
+  .email-btn { display: inline-flex; align-items: center; gap: 8px; background: var(--blue); color: white; padding: 12px 22px; border-radius: 12px; font-size: 15px; font-weight: 500; text-decoration: none; transition: opacity 0.15s; }
+  .email-btn svg { width: 15px; height: 15px; stroke: white; fill: none; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+  .email-btn:hover { opacity: 0.88; text-decoration: none; }
+
+  footer { text-align: center; padding: 28px 24px; color: var(--text-muted); font-size: 13px; }
+
+  @media (max-width: 600px) {
+    .hero { padding: 28px 20px; } .hero h1 { font-size: 30px; }
+    .section { padding: 22px 20px; } .contact-card { padding: 28px 20px; }
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="header-inner">
+    <div class="app-icon">
+      <svg viewBox="0 0 24 24"><path d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2m-6 9l2 2 4-4"/></svg>
+    </div>
+    <span class="app-name">Clear<span>Lab</span></span>
+  </div>
+</header>
+
+<main>
+
+  <div class="hero">
+    <div class="hero-badge">
+      <svg viewBox="0 0 24 24"><path d="M10.29 3.86L1.82 18a2 2 0 001.71 3h16.94a2 2 0 001.71-3L13.71 3.86a2 2 0 00-3.42 0z"/><line x1="12" y1="9" x2="12" y2="13"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg>
+      Important Notice
+    </div>
+    <h1>Disclaimer</h1>
+    <p>Please read this disclaimer carefully before using ClearLab.</p>
+    <div class="updated-pill">
+      <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+      Last updated: April 17, 2026
+    </div>
+  </div>
+
+  <!-- General Disclaimer -->
+  <div class="section">
+    <div class="section-header">
+      <div class="section-icon orange">
+        <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg>
+      </div>
+      <h2>General Disclaimer</h2>
+    </div>
+    <p>The information provided by ClearLab ("we," "us," or "our") on our mobile application is for general informational purposes only. All information on our mobile application is provided in good faith, however we make no representation or warranty of any kind, express or implied, regarding the accuracy, adequacy, validity, reliability, availability, or completeness of any information on our mobile application.</p>
+    <div class="highlight orange">
+      <p><strong>Important:</strong> Under no circumstance shall we have any liability to you for any loss or damage of any kind incurred as a result of the use of our mobile application or reliance on any information provided on our mobile application. Your use of our mobile application and your reliance on any information on our mobile application is solely at your own risk.</p>
+    </div>
+  </div>
+
+  <!-- Medical Disclaimer -->
+  <div class="section">
+    <div class="section-header">
+      <div class="section-icon orange">
+        <svg viewBox="0 0 24 24"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg>
+      </div>
+      <h2>Medical Disclaimer</h2>
+    </div>
+    <p>The application cannot and does not contain medical or health advice. The medical and health information provided through ClearLab is for general informational and educational purposes only and is not a substitute for professional medical advice.</p>
+    <p>Accordingly, before taking any actions based upon such information, we encourage you to consult with the appropriate healthcare professionals. We do not provide any kind of medical or health advice.</p>
+    <div class="highlight orange">
+      <p><strong>The use or reliance of any information contained on our mobile application is solely at your own risk.</strong> If you have or think you have an urgent medical problem, please contact a qualified healthcare professional immediately.</p>
+    </div>
+  </div>
+
+  <!-- AI Disclaimer -->
+  <div class="section">
+    <div class="section-header">
+      <div class="section-icon">
+        <svg viewBox="0 0 24 24"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+      </div>
+      <h2>AI-Generated Content</h2>
+    </div>
+    <p>The analysis and explanations provided by ClearLab are generated using artificial intelligence (AI) powered by OpenAI's technology. AI-generated content may contain errors, inaccuracies, or misinterpretations.</p>
+    <div class="highlight">
+      <p><strong>AI-generated content should not be relied upon as a substitute for professional medical judgment.</strong> The AI may misread values, misidentify markers, or provide explanations that do not apply to your specific health situation, age, sex, or medical history.</p>
+    </div>
+    <p>Always verify AI-generated explanations with a qualified healthcare professional who has access to your complete medical history and can provide personalized advice.</p>
+  </div>
+
+  <!-- No Doctor-Patient -->
+  <div class="section">
+    <div class="section-header">
+      <div class="section-icon">
+        <svg viewBox="0 0 24 24"><path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 00-3-3.87"/><path d="M16 3.13a4 4 0 010 7.75"/></svg>
+      </div>
+      <h2>No Doctor-Patient Relationship</h2>
+    </div>
+    <p>Use of ClearLab does not create a doctor-patient relationship between you and ClearLab or any of its developers. The app is not intended to replace the professional medical advice, diagnosis, or treatment provided by a licensed healthcare professional.</p>
+    <p>Never disregard professional medical advice or delay seeking it because of something you have read or received through ClearLab.</p>
+  </div>
+
+  <!-- Limitation of Liability -->
+  <div class="section">
+    <div class="section-header">
+      <div class="section-icon">
+        <svg viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+      </div>
+      <h2>Limitation of Liability</h2>
+    </div>
+    <p>To the maximum extent permitted by applicable law, ClearLab and its developers shall not be liable for any indirect, incidental, special, consequential, or punitive damages, including without limitation, loss of profits, data, use, goodwill, or other intangible losses, resulting from:</p>
+    <ul>
+      <li>Your use or inability to use the application</li>
+      <li>Any reliance on information provided by the application or its AI analysis</li>
+      <li>Any errors or inaccuracies in the AI-generated content</li>
+      <li>Any unauthorized access to or use of our servers and any personal information stored therein</li>
+      <li>Any interruption or cessation of transmission to or from the application</li>
+    </ul>
+  </div>
+
+  <div class="contact-card">
+    <h2>Questions?</h2>
+    <p>If you have any questions about this Disclaimer, we're here to help.</p>
+    <a href="mailto:egr.smirnoff@gmail.com" class="email-btn">
+      <svg viewBox="0 0 24 24"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+      egr.smirnoff@gmail.com
+    </a>
+  </div>
+
+</main>
+
+<footer>© 2026 ClearLab. All rights reserved.</footer>
+
+</body>
+</html>
